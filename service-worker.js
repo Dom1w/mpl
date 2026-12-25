@@ -1,4 +1,4 @@
-const CACHE_NAME = "mpl-apostolate-pwa-afd468ae5b7d";
+const CACHE_NAME = "mpl-apostolate-pwa-a055d396396f";
 const PRECACHE_URLS = [
   "./",
   "ar/",
@@ -1711,11 +1711,11 @@ const PRECACHE_URLS = [
   "ru/wundenrosenkranz.html",
   "ru/wunder-des-heiligen-rosenkranzes.html",
   "sitemap.xml",
-  "static/css/main.css?v=0ca8947e292c",
-  "static/css/motion.css?v=0ca8947e292c",
-  "static/css/mpl-apostolate.css?v=0ca8947e292c",
+  "static/css/main.css?v=e00b4e2feb59",
+  "static/css/motion.css?v=e00b4e2feb59",
+  "static/css/mpl-apostolate.css?v=e00b4e2feb59",
   "static/img/logo.png",
-  "static/js/motion.js?v=0ca8947e292c",
+  "static/js/motion.js?v=e00b4e2feb59",
   "zh/",
   "zh/abendgruss-ans-jesulein.html",
   "zh/ablassgebet-hl-josef-fuer-die-sterbenden.html",
